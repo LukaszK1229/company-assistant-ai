@@ -1,0 +1,7 @@
+.venv
+__paycache__
+*.pyc
+.env
+tickets.db
+tichets.db
+.git
